@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tglight"
+version = "1.0.0"
+description = "Лёгкий слой Telegram Bot API: ~24 МБ вместо ~165 МБ у aiogram"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["magic-filter>=1.0.9"]
+keywords = ["telegram", "bot", "aiogram", "memory", "lightweight"]
+
+[project.urls]
+Homepage = "https://github.com/pokhachevskiyVA/tg-light"
+
+[tool.setuptools]
+packages = ["tglight"]
